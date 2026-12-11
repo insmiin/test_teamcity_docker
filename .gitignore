@@ -1,0 +1,4 @@
+# Virtual environments (ignores folders named venv, .venv, or env)
+venv/
+.venv/
+env/
