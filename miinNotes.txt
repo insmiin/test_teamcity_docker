@@ -1,7 +1,7 @@
 -the instruction to run is in README.md
    -i have already install all packages in requirement.txt, so no need to install again in future
 
--just run the command 'pytest'
+-just run the command 'pytest'..
  it will refer to pytest.ini and pick up the default setting and run 'pytest -v --html=report.html --self-contained-html --junitxml=junit.xml'
 
 -basically this project setup a mock Web server with api
